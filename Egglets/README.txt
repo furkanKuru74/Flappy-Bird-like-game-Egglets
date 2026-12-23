@@ -1,1 +1,0 @@
-Bu oyun raylib yardımıyla Algoritmalar ve Programlama dersi projesi için yapılmıştır ayrıca ilk oyun projemdir.
